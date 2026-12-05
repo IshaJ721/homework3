@@ -1,0 +1,47 @@
+=== quicksort_python ===
+1074567698
+[rapl] python3 quicksort.py  (run 1/5)
+[rapl]   time                    5.174 s
+[rapl]   package-0             213.917 J
+[rapl]   package-0/dram         23.629 J
+[rapl]   package-1             247.634 J
+[rapl]   package-1/dram         30.348 J
+[rapl]   package total         461.551 J   (avg 89.2 W)
+[rapl]   dram total             53.977 J   (avg 10.4 W)
+1074567698
+[rapl] python3 quicksort.py  (run 2/5)
+[rapl]   time                    5.167 s
+[rapl]   package-0             213.869 J
+[rapl]   package-0/dram         23.596 J
+[rapl]   package-1             248.129 J
+[rapl]   package-1/dram         30.296 J
+[rapl]   package total         461.999 J   (avg 89.4 W)
+[rapl]   dram total             53.892 J   (avg 10.4 W)
+1074567698
+[rapl] python3 quicksort.py  (run 3/5)
+[rapl]   time                    5.140 s
+[rapl]   package-0             212.550 J
+[rapl]   package-0/dram         23.474 J
+[rapl]   package-1             246.323 J
+[rapl]   package-1/dram         30.119 J
+[rapl]   package total         458.873 J   (avg 89.3 W)
+[rapl]   dram total             53.593 J   (avg 10.4 W)
+1074567698
+[rapl] python3 quicksort.py  (run 4/5)
+[rapl]   time                    5.243 s
+[rapl]   package-0             216.827 J
+[rapl]   package-0/dram         23.935 J
+[rapl]   package-1             250.080 J
+[rapl]   package-1/dram         30.694 J
+[rapl]   package total         466.908 J   (avg 89.1 W)
+[rapl]   dram total             54.629 J   (avg 10.4 W)
+1074567698
+[rapl] python3 quicksort.py  (run 5/5)
+[rapl]   time                    5.177 s
+[rapl]   package-0             214.167 J
+[rapl]   package-0/dram         23.643 J
+[rapl]   package-1             247.313 J
+[rapl]   package-1/dram         30.291 J
+[rapl]   package total         461.480 J   (avg 89.1 W)
+[rapl]   dram total             53.933 J   (avg 10.4 W)
+[rapl] summary over 5 runs: time 5.180 +/- 0.038 s, package 462.162 +/- 2.924 J

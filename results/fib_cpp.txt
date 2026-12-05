@@ -1,0 +1,47 @@
+=== fib_cpp ===
+9227465
+[rapl] ./bin/fib  (run 1/5)
+[rapl]   time                    0.030 s
+[rapl]   package-0               1.204 J
+[rapl]   package-0/dram          0.134 J
+[rapl]   package-1               1.402 J
+[rapl]   package-1/dram          0.170 J
+[rapl]   package total           2.606 J   (avg 88.3 W)
+[rapl]   dram total              0.303 J   (avg 10.3 W)
+9227465
+[rapl] ./bin/fib  (run 2/5)
+[rapl]   time                    0.029 s
+[rapl]   package-0               1.247 J
+[rapl]   package-0/dram          0.138 J
+[rapl]   package-1               1.354 J
+[rapl]   package-1/dram          0.163 J
+[rapl]   package total           2.601 J   (avg 89.6 W)
+[rapl]   dram total              0.301 J   (avg 10.4 W)
+9227465
+[rapl] ./bin/fib  (run 3/5)
+[rapl]   time                    0.025 s
+[rapl]   package-0               0.997 J
+[rapl]   package-0/dram          0.110 J
+[rapl]   package-1               1.154 J
+[rapl]   package-1/dram          0.134 J
+[rapl]   package total           2.151 J   (avg 87.1 W)
+[rapl]   dram total              0.245 J   (avg 9.9 W)
+9227465
+[rapl] ./bin/fib  (run 4/5)
+[rapl]   time                    0.025 s
+[rapl]   package-0               1.039 J
+[rapl]   package-0/dram          0.115 J
+[rapl]   package-1               1.152 J
+[rapl]   package-1/dram          0.133 J
+[rapl]   package total           2.191 J   (avg 88.7 W)
+[rapl]   dram total              0.248 J   (avg 10.0 W)
+9227465
+[rapl] ./bin/fib  (run 5/5)
+[rapl]   time                    0.029 s
+[rapl]   package-0               1.204 J
+[rapl]   package-0/dram          0.133 J
+[rapl]   package-1               1.311 J
+[rapl]   package-1/dram          0.163 J
+[rapl]   package total           2.515 J   (avg 87.7 W)
+[rapl]   dram total              0.296 J   (avg 10.3 W)
+[rapl] summary over 5 runs: time 0.027 +/- 0.002 s, package 2.413 +/- 0.224 J

@@ -1,0 +1,47 @@
+=== matmul_java ===
+1289528516
+[rapl] java -cp bin MatMul  (run 1/5)
+[rapl]   time                    0.095 s
+[rapl]   package-0               4.796 J
+[rapl]   package-0/dram          0.449 J
+[rapl]   package-1               3.754 J
+[rapl]   package-1/dram          0.544 J
+[rapl]   package total           8.549 J   (avg 90.5 W)
+[rapl]   dram total              0.993 J   (avg 10.5 W)
+1289528516
+[rapl] java -cp bin MatMul  (run 2/5)
+[rapl]   time                    0.092 s
+[rapl]   package-0               4.841 J
+[rapl]   package-0/dram          0.446 J
+[rapl]   package-1               3.677 J
+[rapl]   package-1/dram          0.529 J
+[rapl]   package total           8.517 J   (avg 92.1 W)
+[rapl]   dram total              0.975 J   (avg 10.5 W)
+1289528516
+[rapl] java -cp bin MatMul  (run 3/5)
+[rapl]   time                    0.091 s
+[rapl]   package-0               4.118 J
+[rapl]   package-0/dram          0.426 J
+[rapl]   package-1               4.588 J
+[rapl]   package-1/dram          0.540 J
+[rapl]   package total           8.706 J   (avg 95.5 W)
+[rapl]   dram total              0.967 J   (avg 10.6 W)
+1289528516
+[rapl] java -cp bin MatMul  (run 4/5)
+[rapl]   time                    0.091 s
+[rapl]   package-0               3.792 J
+[rapl]   package-0/dram          0.417 J
+[rapl]   package-1               4.693 J
+[rapl]   package-1/dram          0.548 J
+[rapl]   package total           8.486 J   (avg 93.5 W)
+[rapl]   dram total              0.965 J   (avg 10.6 W)
+1289528516
+[rapl] java -cp bin MatMul  (run 5/5)
+[rapl]   time                    0.085 s
+[rapl]   package-0               3.535 J
+[rapl]   package-0/dram          0.389 J
+[rapl]   package-1               4.479 J
+[rapl]   package-1/dram          0.504 J
+[rapl]   package total           8.014 J   (avg 94.4 W)
+[rapl]   dram total              0.893 J   (avg 10.5 W)
+[rapl] summary over 5 runs: time 0.091 +/- 0.004 s, package 8.454 +/- 0.260 J

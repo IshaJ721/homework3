@@ -1,0 +1,47 @@
+=== fib_python ===
+9227465
+[rapl] python3 fib.py  (run 1/5)
+[rapl]   time                    1.474 s
+[rapl]   package-0              61.242 J
+[rapl]   package-0/dram          6.741 J
+[rapl]   package-1              71.095 J
+[rapl]   package-1/dram          8.218 J
+[rapl]   package total         132.337 J   (avg 89.8 W)
+[rapl]   dram total             14.959 J   (avg 10.2 W)
+9227465
+[rapl] python3 fib.py  (run 2/5)
+[rapl]   time                    1.470 s
+[rapl]   package-0              60.769 J
+[rapl]   package-0/dram          6.717 J
+[rapl]   package-1              70.728 J
+[rapl]   package-1/dram          8.197 J
+[rapl]   package total         131.498 J   (avg 89.5 W)
+[rapl]   dram total             14.913 J   (avg 10.1 W)
+9227465
+[rapl] python3 fib.py  (run 3/5)
+[rapl]   time                    1.470 s
+[rapl]   package-0              60.670 J
+[rapl]   package-0/dram          6.700 J
+[rapl]   package-1              70.748 J
+[rapl]   package-1/dram          8.198 J
+[rapl]   package total         131.417 J   (avg 89.4 W)
+[rapl]   dram total             14.898 J   (avg 10.1 W)
+9227465
+[rapl] python3 fib.py  (run 4/5)
+[rapl]   time                    1.473 s
+[rapl]   package-0              60.996 J
+[rapl]   package-0/dram          6.722 J
+[rapl]   package-1              71.027 J
+[rapl]   package-1/dram          8.151 J
+[rapl]   package total         132.023 J   (avg 89.6 W)
+[rapl]   dram total             14.873 J   (avg 10.1 W)
+9227465
+[rapl] python3 fib.py  (run 5/5)
+[rapl]   time                    1.471 s
+[rapl]   package-0              60.813 J
+[rapl]   package-0/dram          6.714 J
+[rapl]   package-1              70.670 J
+[rapl]   package-1/dram          8.154 J
+[rapl]   package total         131.483 J   (avg 89.4 W)
+[rapl]   dram total             14.868 J   (avg 10.1 W)
+[rapl] summary over 5 runs: time 1.471 +/- 0.002 s, package 131.752 +/- 0.408 J

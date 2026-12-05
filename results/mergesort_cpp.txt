@@ -1,0 +1,47 @@
+=== mergesort_cpp ===
+1074567698
+[rapl] ./bin/mergesort  (run 1/5)
+[rapl]   time                    0.222 s
+[rapl]   package-0               9.204 J
+[rapl]   package-0/dram          1.018 J
+[rapl]   package-1              10.480 J
+[rapl]   package-1/dram          1.268 J
+[rapl]   package total          19.685 J   (avg 88.5 W)
+[rapl]   dram total              2.286 J   (avg 10.3 W)
+1074567698
+[rapl] ./bin/mergesort  (run 2/5)
+[rapl]   time                    0.221 s
+[rapl]   package-0               9.130 J
+[rapl]   package-0/dram          1.010 J
+[rapl]   package-1              10.334 J
+[rapl]   package-1/dram          1.261 J
+[rapl]   package total          19.465 J   (avg 88.0 W)
+[rapl]   dram total              2.271 J   (avg 10.3 W)
+1074567698
+[rapl] ./bin/mergesort  (run 3/5)
+[rapl]   time                    0.220 s
+[rapl]   package-0               9.120 J
+[rapl]   package-0/dram          1.007 J
+[rapl]   package-1              10.496 J
+[rapl]   package-1/dram          1.238 J
+[rapl]   package total          19.617 J   (avg 89.3 W)
+[rapl]   dram total              2.245 J   (avg 10.2 W)
+1074567698
+[rapl] ./bin/mergesort  (run 4/5)
+[rapl]   time                    0.222 s
+[rapl]   package-0              10.895 J
+[rapl]   package-0/dram          1.027 J
+[rapl]   package-1               8.784 J
+[rapl]   package-1/dram          1.222 J
+[rapl]   package total          19.680 J   (avg 88.7 W)
+[rapl]   dram total              2.248 J   (avg 10.1 W)
+1074567698
+[rapl] ./bin/mergesort  (run 5/5)
+[rapl]   time                    0.222 s
+[rapl]   package-0               9.194 J
+[rapl]   package-0/dram          1.016 J
+[rapl]   package-1              10.274 J
+[rapl]   package-1/dram          1.261 J
+[rapl]   package total          19.469 J   (avg 87.9 W)
+[rapl]   dram total              2.277 J   (avg 10.3 W)
+[rapl] summary over 5 runs: time 0.221 +/- 0.001 s, package 19.583 +/- 0.109 J

@@ -1,0 +1,47 @@
+=== mergesort_python ===
+1074567698
+[rapl] python3 mergesort.py  (run 1/5)
+[rapl]   time                    8.895 s
+[rapl]   package-0             367.623 J
+[rapl]   package-0/dram         40.587 J
+[rapl]   package-1             423.055 J
+[rapl]   package-1/dram         51.467 J
+[rapl]   package total         790.678 J   (avg 88.9 W)
+[rapl]   dram total             92.055 J   (avg 10.3 W)
+1074567698
+[rapl] python3 mergesort.py  (run 2/5)
+[rapl]   time                    8.842 s
+[rapl]   package-0             365.863 J
+[rapl]   package-0/dram         40.345 J
+[rapl]   package-1             422.697 J
+[rapl]   package-1/dram         51.333 J
+[rapl]   package total         788.560 J   (avg 89.2 W)
+[rapl]   dram total             91.678 J   (avg 10.4 W)
+1074567698
+[rapl] python3 mergesort.py  (run 3/5)
+[rapl]   time                    8.842 s
+[rapl]   package-0             365.495 J
+[rapl]   package-0/dram         40.349 J
+[rapl]   package-1             419.876 J
+[rapl]   package-1/dram         51.277 J
+[rapl]   package total         785.371 J   (avg 88.8 W)
+[rapl]   dram total             91.626 J   (avg 10.4 W)
+1074567698
+[rapl] python3 mergesort.py  (run 4/5)
+[rapl]   time                    8.945 s
+[rapl]   package-0             370.151 J
+[rapl]   package-0/dram         40.770 J
+[rapl]   package-1             428.125 J
+[rapl]   package-1/dram         52.003 J
+[rapl]   package total         798.277 J   (avg 89.2 W)
+[rapl]   dram total             92.773 J   (avg 10.4 W)
+1074567698
+[rapl] python3 mergesort.py  (run 5/5)
+[rapl]   time                    8.839 s
+[rapl]   package-0             365.118 J
+[rapl]   package-0/dram         40.339 J
+[rapl]   package-1             421.961 J
+[rapl]   package-1/dram         51.420 J
+[rapl]   package total         787.079 J   (avg 89.0 W)
+[rapl]   dram total             91.759 J   (avg 10.4 W)
+[rapl] summary over 5 runs: time 8.873 +/- 0.047 s, package 789.993 +/- 5.025 J

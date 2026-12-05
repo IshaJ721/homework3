@@ -1,0 +1,47 @@
+=== mergesort_java ===
+1074567698
+[rapl] java -cp bin MergeSort  (run 1/5)
+[rapl]   time                    0.378 s
+[rapl]   package-0              19.292 J
+[rapl]   package-0/dram          1.766 J
+[rapl]   package-1              14.994 J
+[rapl]   package-1/dram          2.095 J
+[rapl]   package total          34.285 J   (avg 90.7 W)
+[rapl]   dram total              3.862 J   (avg 10.2 W)
+1074567698
+[rapl] java -cp bin MergeSort  (run 2/5)
+[rapl]   time                    0.391 s
+[rapl]   package-0              16.759 J
+[rapl]   package-0/dram          1.802 J
+[rapl]   package-1              18.326 J
+[rapl]   package-1/dram          2.248 J
+[rapl]   package total          35.085 J   (avg 89.8 W)
+[rapl]   dram total              4.050 J   (avg 10.4 W)
+1074567698
+[rapl] java -cp bin MergeSort  (run 3/5)
+[rapl]   time                    0.385 s
+[rapl]   package-0              15.975 J
+[rapl]   package-0/dram          1.764 J
+[rapl]   package-1              18.834 J
+[rapl]   package-1/dram          2.249 J
+[rapl]   package total          34.809 J   (avg 90.3 W)
+[rapl]   dram total              4.013 J   (avg 10.4 W)
+1074567698
+[rapl] java -cp bin MergeSort  (run 4/5)
+[rapl]   time                    0.382 s
+[rapl]   package-0              15.902 J
+[rapl]   package-0/dram          1.750 J
+[rapl]   package-1              18.393 J
+[rapl]   package-1/dram          2.227 J
+[rapl]   package total          34.295 J   (avg 89.7 W)
+[rapl]   dram total              3.977 J   (avg 10.4 W)
+1074567698
+[rapl] java -cp bin MergeSort  (run 5/5)
+[rapl]   time                    0.381 s
+[rapl]   package-0              16.185 J
+[rapl]   package-0/dram          1.754 J
+[rapl]   package-1              18.535 J
+[rapl]   package-1/dram          2.232 J
+[rapl]   package total          34.720 J   (avg 91.2 W)
+[rapl]   dram total              3.986 J   (avg 10.5 W)
+[rapl] summary over 5 runs: time 0.383 +/- 0.005 s, package 34.639 +/- 0.346 J

@@ -1,0 +1,47 @@
+=== quicksort_cpp ===
+1074567698
+[rapl] ./bin/quicksort  (run 1/5)
+[rapl]   time                    0.182 s
+[rapl]   package-0               7.553 J
+[rapl]   package-0/dram          0.835 J
+[rapl]   package-1               8.442 J
+[rapl]   package-1/dram          1.017 J
+[rapl]   package total          15.995 J   (avg 87.8 W)
+[rapl]   dram total              1.853 J   (avg 10.2 W)
+1074567698
+[rapl] ./bin/quicksort  (run 2/5)
+[rapl]   time                    0.182 s
+[rapl]   package-0               7.548 J
+[rapl]   package-0/dram          0.835 J
+[rapl]   package-1               8.585 J
+[rapl]   package-1/dram          1.028 J
+[rapl]   package total          16.133 J   (avg 88.6 W)
+[rapl]   dram total              1.864 J   (avg 10.2 W)
+1074567698
+[rapl] ./bin/quicksort  (run 3/5)
+[rapl]   time                    0.182 s
+[rapl]   package-0               7.503 J
+[rapl]   package-0/dram          0.830 J
+[rapl]   package-1               8.656 J
+[rapl]   package-1/dram          1.026 J
+[rapl]   package total          16.160 J   (avg 88.8 W)
+[rapl]   dram total              1.857 J   (avg 10.2 W)
+1074567698
+[rapl] ./bin/quicksort  (run 4/5)
+[rapl]   time                    0.177 s
+[rapl]   package-0               7.350 J
+[rapl]   package-0/dram          0.815 J
+[rapl]   package-1               8.098 J
+[rapl]   package-1/dram          0.997 J
+[rapl]   package total          15.448 J   (avg 87.4 W)
+[rapl]   dram total              1.812 J   (avg 10.2 W)
+1074567698
+[rapl] ./bin/quicksort  (run 5/5)
+[rapl]   time                    0.181 s
+[rapl]   package-0               7.497 J
+[rapl]   package-0/dram          0.831 J
+[rapl]   package-1               8.356 J
+[rapl]   package-1/dram          1.019 J
+[rapl]   package total          15.853 J   (avg 87.4 W)
+[rapl]   dram total              1.850 J   (avg 10.2 W)
+[rapl] summary over 5 runs: time 0.181 +/- 0.002 s, package 15.917 +/- 0.290 J

@@ -1,0 +1,47 @@
+=== fib_java ===
+9227465
+[rapl] java -cp bin Fib  (run 1/5)
+[rapl]   time                    0.082 s
+[rapl]   package-0               3.411 J
+[rapl]   package-0/dram          0.379 J
+[rapl]   package-1               4.110 J
+[rapl]   package-1/dram          0.487 J
+[rapl]   package total           7.521 J   (avg 92.0 W)
+[rapl]   dram total              0.867 J   (avg 10.6 W)
+9227465
+[rapl] java -cp bin Fib  (run 2/5)
+[rapl]   time                    0.074 s
+[rapl]   package-0               3.086 J
+[rapl]   package-0/dram          0.345 J
+[rapl]   package-1               3.747 J
+[rapl]   package-1/dram          0.431 J
+[rapl]   package total           6.832 J   (avg 92.6 W)
+[rapl]   dram total              0.776 J   (avg 10.5 W)
+9227465
+[rapl] java -cp bin Fib  (run 3/5)
+[rapl]   time                    0.081 s
+[rapl]   package-0               3.330 J
+[rapl]   package-0/dram          0.371 J
+[rapl]   package-1               4.006 J
+[rapl]   package-1/dram          0.474 J
+[rapl]   package total           7.336 J   (avg 91.0 W)
+[rapl]   dram total              0.846 J   (avg 10.5 W)
+9227465
+[rapl] java -cp bin Fib  (run 4/5)
+[rapl]   time                    0.082 s
+[rapl]   package-0               4.161 J
+[rapl]   package-0/dram          0.397 J
+[rapl]   package-1               3.356 J
+[rapl]   package-1/dram          0.474 J
+[rapl]   package total           7.517 J   (avg 91.2 W)
+[rapl]   dram total              0.872 J   (avg 10.6 W)
+9227465
+[rapl] java -cp bin Fib  (run 5/5)
+[rapl]   time                    0.079 s
+[rapl]   package-0               4.029 J
+[rapl]   package-0/dram          0.373 J
+[rapl]   package-1               3.114 J
+[rapl]   package-1/dram          0.445 J
+[rapl]   package total           7.143 J   (avg 90.6 W)
+[rapl]   dram total              0.818 J   (avg 10.4 W)
+[rapl] summary over 5 runs: time 0.079 +/- 0.003 s, package 7.270 +/- 0.290 J

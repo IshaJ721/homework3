@@ -1,0 +1,47 @@
+=== quicksort_java ===
+1074567698
+[rapl] java -cp bin QuickSort  (run 1/5)
+[rapl]   time                    0.272 s
+[rapl]   package-0              11.467 J
+[rapl]   package-0/dram          1.253 J
+[rapl]   package-1              13.350 J
+[rapl]   package-1/dram          1.578 J
+[rapl]   package total          24.818 J   (avg 91.3 W)
+[rapl]   dram total              2.831 J   (avg 10.4 W)
+1074567698
+[rapl] java -cp bin QuickSort  (run 2/5)
+[rapl]   time                    0.271 s
+[rapl]   package-0              11.214 J
+[rapl]   package-0/dram          1.241 J
+[rapl]   package-1              13.245 J
+[rapl]   package-1/dram          1.564 J
+[rapl]   package total          24.459 J   (avg 90.2 W)
+[rapl]   dram total              2.805 J   (avg 10.3 W)
+1074567698
+[rapl] java -cp bin QuickSort  (run 3/5)
+[rapl]   time                    0.257 s
+[rapl]   package-0              10.635 J
+[rapl]   package-0/dram          1.178 J
+[rapl]   package-1              12.450 J
+[rapl]   package-1/dram          1.485 J
+[rapl]   package total          23.085 J   (avg 89.7 W)
+[rapl]   dram total              2.662 J   (avg 10.3 W)
+1074567698
+[rapl] java -cp bin QuickSort  (run 4/5)
+[rapl]   time                    0.257 s
+[rapl]   package-0              10.618 J
+[rapl]   package-0/dram          1.175 J
+[rapl]   package-1              12.421 J
+[rapl]   package-1/dram          1.476 J
+[rapl]   package total          23.039 J   (avg 89.7 W)
+[rapl]   dram total              2.650 J   (avg 10.3 W)
+1074567698
+[rapl] java -cp bin QuickSort  (run 5/5)
+[rapl]   time                    0.269 s
+[rapl]   package-0              13.711 J
+[rapl]   package-0/dram          1.253 J
+[rapl]   package-1              10.737 J
+[rapl]   package-1/dram          1.514 J
+[rapl]   package total          24.448 J   (avg 91.0 W)
+[rapl]   dram total              2.767 J   (avg 10.3 W)
+[rapl] summary over 5 runs: time 0.265 +/- 0.008 s, package 23.970 +/- 0.842 J

@@ -1,0 +1,47 @@
+=== matmul_cpp ===
+1289528516
+[rapl] ./bin/matmul  (run 1/5)
+[rapl]   time                    0.047 s
+[rapl]   package-0               1.993 J
+[rapl]   package-0/dram          0.220 J
+[rapl]   package-1               2.235 J
+[rapl]   package-1/dram          0.264 J
+[rapl]   package total           4.228 J   (avg 89.2 W)
+[rapl]   dram total              0.483 J   (avg 10.2 W)
+1289528516
+[rapl] ./bin/matmul  (run 2/5)
+[rapl]   time                    0.047 s
+[rapl]   package-0               1.920 J
+[rapl]   package-0/dram          0.213 J
+[rapl]   package-1               2.263 J
+[rapl]   package-1/dram          0.267 J
+[rapl]   package total           4.183 J   (avg 89.8 W)
+[rapl]   dram total              0.481 J   (avg 10.3 W)
+1289528516
+[rapl] ./bin/matmul  (run 3/5)
+[rapl]   time                    0.047 s
+[rapl]   package-0               1.951 J
+[rapl]   package-0/dram          0.216 J
+[rapl]   package-1               2.224 J
+[rapl]   package-1/dram          0.266 J
+[rapl]   package total           4.176 J   (avg 88.7 W)
+[rapl]   dram total              0.482 J   (avg 10.2 W)
+1289528516
+[rapl] ./bin/matmul  (run 4/5)
+[rapl]   time                    0.047 s
+[rapl]   package-0               1.970 J
+[rapl]   package-0/dram          0.216 J
+[rapl]   package-1               2.233 J
+[rapl]   package-1/dram          0.267 J
+[rapl]   package total           4.203 J   (avg 89.5 W)
+[rapl]   dram total              0.483 J   (avg 10.3 W)
+1289528516
+[rapl] ./bin/matmul  (run 5/5)
+[rapl]   time                    0.046 s
+[rapl]   package-0               1.912 J
+[rapl]   package-0/dram          0.212 J
+[rapl]   package-1               2.168 J
+[rapl]   package-1/dram          0.259 J
+[rapl]   package total           4.080 J   (avg 88.4 W)
+[rapl]   dram total              0.471 J   (avg 10.2 W)
+[rapl] summary over 5 runs: time 0.047 +/- 0.000 s, package 4.174 +/- 0.056 J

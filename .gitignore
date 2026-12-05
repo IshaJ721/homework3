@@ -2,3 +2,6 @@
 *.o
 __pycache__/
 *.csv
+bin/
+*.class
+hw3_programs.tar.gz

@@ -1,0 +1,47 @@
+=== matmul_python ===
+1289528516
+[rapl] python3 matmul.py  (run 1/5)
+[rapl]   time                   10.490 s
+[rapl]   package-0             434.780 J
+[rapl]   package-0/dram         47.948 J
+[rapl]   package-1             502.241 J
+[rapl]   package-1/dram         59.064 J
+[rapl]   package total         937.021 J   (avg 89.3 W)
+[rapl]   dram total            107.012 J   (avg 10.2 W)
+1289528516
+[rapl] python3 matmul.py  (run 2/5)
+[rapl]   time                   10.262 s
+[rapl]   package-0             424.272 J
+[rapl]   package-0/dram         46.854 J
+[rapl]   package-1             493.047 J
+[rapl]   package-1/dram         57.680 J
+[rapl]   package total         917.319 J   (avg 89.4 W)
+[rapl]   dram total            104.534 J   (avg 10.2 W)
+1289528516
+[rapl] python3 matmul.py  (run 3/5)
+[rapl]   time                   10.440 s
+[rapl]   package-0             432.048 J
+[rapl]   package-0/dram         47.686 J
+[rapl]   package-1             500.077 J
+[rapl]   package-1/dram         58.821 J
+[rapl]   package total         932.125 J   (avg 89.3 W)
+[rapl]   dram total            106.506 J   (avg 10.2 W)
+1289528516
+[rapl] python3 matmul.py  (run 4/5)
+[rapl]   time                   10.578 s
+[rapl]   package-0             437.813 J
+[rapl]   package-0/dram         48.278 J
+[rapl]   package-1             513.042 J
+[rapl]   package-1/dram         59.524 J
+[rapl]   package total         950.855 J   (avg 89.9 W)
+[rapl]   dram total            107.801 J   (avg 10.2 W)
+1289528516
+[rapl] python3 matmul.py  (run 5/5)
+[rapl]   time                   10.635 s
+[rapl]   package-0             440.142 J
+[rapl]   package-0/dram         48.605 J
+[rapl]   package-1             516.704 J
+[rapl]   package-1/dram         59.771 J
+[rapl]   package total         956.846 J   (avg 90.0 W)
+[rapl]   dram total            108.376 J   (avg 10.2 W)
+[rapl] summary over 5 runs: time 10.481 +/- 0.144 s, package 938.833 +/- 15.653 J

@@ -1,0 +1,42 @@
+=== idle ===
+[rapl] sleep 10  (run 1/5)
+[rapl]   time                   10.002 s
+[rapl]   package-0             415.105 J
+[rapl]   package-0/dram         45.699 J
+[rapl]   package-1             384.599 J
+[rapl]   package-1/dram         55.024 J
+[rapl]   package total         799.704 J   (avg 80.0 W)
+[rapl]   dram total            100.723 J   (avg 10.1 W)
+[rapl] sleep 10  (run 2/5)
+[rapl]   time                   10.002 s
+[rapl]   package-0             422.785 J
+[rapl]   package-0/dram         46.124 J
+[rapl]   package-1             385.139 J
+[rapl]   package-1/dram         55.291 J
+[rapl]   package total         807.924 J   (avg 80.8 W)
+[rapl]   dram total            101.414 J   (avg 10.1 W)
+[rapl] sleep 10  (run 3/5)
+[rapl]   time                   10.001 s
+[rapl]   package-0             413.850 J
+[rapl]   package-0/dram         45.702 J
+[rapl]   package-1             384.808 J
+[rapl]   package-1/dram         55.341 J
+[rapl]   package total         798.658 J   (avg 79.9 W)
+[rapl]   dram total            101.044 J   (avg 10.1 W)
+[rapl] sleep 10  (run 4/5)
+[rapl]   time                   10.001 s
+[rapl]   package-0             413.523 J
+[rapl]   package-0/dram         45.669 J
+[rapl]   package-1             385.079 J
+[rapl]   package-1/dram         55.359 J
+[rapl]   package total         798.602 J   (avg 79.9 W)
+[rapl]   dram total            101.029 J   (avg 10.1 W)
+[rapl] sleep 10  (run 5/5)
+[rapl]   time                   10.003 s
+[rapl]   package-0             413.787 J
+[rapl]   package-0/dram         45.658 J
+[rapl]   package-1             384.400 J
+[rapl]   package-1/dram         55.353 J
+[rapl]   package total         798.187 J   (avg 79.8 W)
+[rapl]   dram total            101.011 J   (avg 10.1 W)
+[rapl] summary over 5 runs: time 10.002 +/- 0.001 s, package 800.615 +/- 4.124 J
